@@ -1,0 +1,6 @@
+title: Raven Bitcoin Research Hub
+description: Bilingual Bitcoin long-term investment research hub
+theme: minima
+markdown: kramdown
+header_pages:
+  - README.md
